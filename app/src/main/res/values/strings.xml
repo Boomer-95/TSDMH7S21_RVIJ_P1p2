@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">TSDMH7S21_RVIJ_P1E2-1</string>
+    <string name="titulo">Calculadora Básica</string>
+    <string name="titulo2">Operaciones con 2 numeros</string>
+    <string name="primer">Ingresa el primer número:</string>
+    <string name="segundo">Ingresa el segundo número:</string>
+    <string name="ingp">Primer número</string>
+    <string name="ings">Segundo número ó define "n"</string>
+    <string name="btresta">Restar</string>
+    <string name="btsuma">Sumar</string>
+    <string name="btmul">Multiplicar</string>
+    <string name="btdivi">Dividir</string>
+    <string name="resul">Resultado</string>
+    <string name="raiz">Raíz</string>
+    <string name="potencia">^n</string>
+
+</resources>
